@@ -1,0 +1,8 @@
+# admin은 모든 API(GET, POST, PUT, DELETE) 사용 가능
+p, admin, /api/users, GET
+p, admin, /api/users, POST
+p, admin, /api/users, PUT
+p, admin, /api/users, DELETE
+
+# 일반 유저는 목록 조회만 가능
+p, user, /api/users, GET
